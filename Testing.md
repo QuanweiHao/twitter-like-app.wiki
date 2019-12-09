@@ -10,6 +10,7 @@
 1. Search for user interested you by steps above
 2. Or you can also find a user by watching one user's follower or look the list of following
 3. Click the "follow+" button right next to the username
+4. Re-click the button can cancel the option 
 ### A user can see all of the posts of a user
 1. find a user
 2. Click the name with underline
@@ -20,5 +21,9 @@
 2. Click the name with underline
 3. Click the following
 4. A user can also see his/her own follower information by click "my profile" button at user home page
-### A user can write or delete their own posts
+### A user can do CRUD work on their own posts
+1. create: click create--> add title and body-->click "save posts" at the bottom
+2. read: click my profile and you can see the list of the posts, click a certain post to read details.
+3. update: my profile-->certain post--> edit(right-top corner)--> save Update
+4. delete: my profile-->certain post-->delete
  
