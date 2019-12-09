@@ -1,13 +1,12 @@
-### A user can search for posts by the keywords and information:
-
+### A user can search for posts by the keywords and information
 1.redirect your browser to localhost:/3000 to the home page
 2.Use the prepared username and password on right-top corner to login, or click the "sign up for OurApp" button to register  for a new user by provide username, password and email address  
 3.Click the search button on right-top corner to search the information post by others.
-### A user can see other users detail information:
+### A user can see other users detail information
 1.Search for the posts interested you by steps above
 2.Click the username of the user posting the post
 3.You can see all of the detail information about this user
-### A user can follow other user to see all of their posts:
+### A user can follow other user to see all of their posts
 1.Search for user interested you by steps above
 2.Or you can also find a user by watching one user's follower or look the list of following
 3.Click the "follow+" button right next to the username
