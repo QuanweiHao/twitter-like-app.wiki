@@ -17,13 +17,16 @@ All of users can:
 In addition:
 The user can:
   1. Apply for a position 
+
 The Company Employee can:
   1. Join or leave a company
   2. Create or delete a position
+
 The administrator can:
   1. create or delete a company
   2. do CRUD on all of users
   3. delete all of posts
+
 ![](https://github.com/QuanweiHao/cs5200_fall2019_final_project/blob/master/Final.PNG)
 **API EndPoint:**
 https://api.linkedin.com/v2
