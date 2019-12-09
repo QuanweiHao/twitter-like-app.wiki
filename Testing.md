@@ -14,9 +14,11 @@
 1. find a user
 2. Click the name with underline
 3. Click the posts button
+4. A user can also see his/her own posts at user homepage or by click "my profile" button
 ### A user can see all of the users following one user
 1. find a user
 2. Click the name with underline
-3. Click the posts button
+3. Click the following
+4. A user can also see his/her own follower information by click "my profile" button at user home page
 ### A user can write or delete their own posts
  
