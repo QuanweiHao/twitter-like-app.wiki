@@ -26,4 +26,9 @@
 2. read: click my profile and you can see the list of the posts, click a certain post to read details.
 3. update: my profile-->certain post--> edit(right-top corner)--> save Update
 4. delete: my profile-->certain post-->delete
+### A user can chat with each other
+1. Login at home page by enter username and password in boxes on right-top corner
+2. Click the chat button on the top of the page
+3. Enter the massage in the chat window
+4. Press the Enter to send to message and chat with any other user now online
  
