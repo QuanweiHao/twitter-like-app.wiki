@@ -13,6 +13,7 @@ All of users can:
   6. chat with each other
   7. Search for company information by company name
   8. Search for position information by position name
+
 In addition:
 The user can:
   1. Apply for a position 
@@ -23,5 +24,6 @@ The administrator can:
   1. create or delete a company
   2. do CRUD on all of users
   3. delete all of posts
+![](https://github.com/QuanweiHao/cs5200_fall2019_final_project/blob/master/Final.PNG)
 **API EndPoint:**
 https://api.linkedin.com/v2
