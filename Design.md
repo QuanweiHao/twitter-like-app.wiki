@@ -1,1 +1,1 @@
-![](https://github.com/QuanweiHao/cs5200_fall2019_final_project/blob/master/Final.png)
+![](https://github.com/QuanweiHao/cs5200_fall2019_final_project/blob/master/Final.PNG)
