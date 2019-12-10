@@ -1,5 +1,6 @@
 **Problem Statement**:
-People always need to keep communicate with others for both getting useful information and get human resource when they are searching for a job. But it is hard to keep communicate with a lot of people and get useful information in thousands information of companies, positions and other people. The relationship network between people can satisfy both of the requirements and help users to get information, post their own information in a more efficient way. 
+People always need to keep communicate with others for both getting useful information and get human resource when they are searching for a job. But it is hard to keep communicate with a lot of people and get useful information in thousands information of companies, positions and other people. The relationship network between people can satisfy both of the requirements and help users to get information, post their own information in a more efficient way.
+ 
 **Proposed Solution:** 
 To solve the problems mentioned above, we designed this database to help users, employees, and administrators search, follow, communicate with each other and do job management or apply work by interact with the database.
 
